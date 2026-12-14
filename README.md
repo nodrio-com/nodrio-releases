@@ -1,16 +1,16 @@
-# nodrio 0.2.54 테스트판 설치 안내
+# nodrio 0.2.55 테스트판 설치 안내
 
 정식 서명을 받기 전의 테스트판입니다. 그래서 설치할 때 운영체제가 한 번 막습니다. 아래 순서대로 풀면 됩니다. 자동 업데이트와 Google 로그인은 이 판에 없습니다.
 
 ## 받을 파일
 
-https://github.com/nodrio-com/nodrio-releases/releases/tag/v0.2.54 에서 받습니다.
+https://github.com/nodrio-com/nodrio-releases/releases/tag/v0.2.55 에서 받습니다.
 
 | 컴퓨터 | 파일 |
 | --- | --- |
-| Mac (M1 이후, Apple Silicon) | `nodrio-0.2.54-NoGoogle-macOS-arm64.zip` |
-| Windows (일반 Intel·AMD) | `nodrio-0.2.54-NoGoogle-Windows-x64.zip` |
-| Windows (ARM, Snapdragon 등) | `nodrio-0.2.54-NoGoogle-Windows-arm64.zip` |
+| Mac (M1 이후, Apple Silicon) | `nodrio-0.2.55-NoGoogle-macOS-arm64.zip` |
+| Windows (일반 Intel·AMD) | `nodrio-0.2.55-NoGoogle-Windows-x64.zip` |
+| Windows (ARM, Snapdragon 등) | `nodrio-0.2.55-NoGoogle-Windows-arm64.zip` |
 
 Intel Mac용은 없습니다.
 
@@ -29,7 +29,8 @@ Intel Mac용은 없습니다.
 
 ## 알아 둘 것
 
-- **PC 정리 단축키**(Mac `⌘⌥⇧K`)는 실행 중인 앱을 종료합니다. 누르면 종료할 앱 목록과 확인 창이 먼저 뜹니다.
+- **단축키는 처음엔 모두 비어 있습니다.** 설정 창에서 필요한 것만 직접 지정합니다.
+- **PC 정리**는 실행 중인 앱을 종료하는 기능입니다. 단축키를 지정해 누르면 종료할 앱 목록과 확인 창이 먼저 뜹니다.
 - 운세 풀이는 한국어로만 나옵니다.
 - 데이터는 이 컴퓨터에만 저장됩니다. 지울 때는 앱을 지우고 `nodrio` 프로필 폴더(Mac `~/Library/Application Support/nodrio`, Windows `%APPDATA%\nodrio`)를 지웁니다.
 

@@ -1,16 +1,16 @@
-# nodrio 0.2.55 테스트판 설치 안내
+# nodrio 0.2.56 테스트판 설치 안내
 
 정식 서명을 받기 전의 테스트판입니다. 그래서 설치할 때 운영체제가 한 번 막습니다. 아래 순서대로 풀면 됩니다. 자동 업데이트와 Google 로그인은 이 판에 없습니다.
 
 ## 받을 파일
 
-https://github.com/nodrio-com/nodrio-releases/releases/tag/v0.2.55 에서 받습니다.
+https://github.com/nodrio-com/nodrio-releases/releases/tag/v0.2.56 에서 받습니다.
 
 | 컴퓨터 | 파일 |
 | --- | --- |
-| Mac (M1 이후, Apple Silicon) | `nodrio-0.2.55-NoGoogle-macOS-arm64.zip` |
-| Windows (일반 Intel·AMD) | `nodrio-0.2.55-NoGoogle-Windows-x64.zip` |
-| Windows (ARM, Snapdragon 등) | `nodrio-0.2.55-NoGoogle-Windows-arm64.zip` |
+| Mac (M1 이후, Apple Silicon) | `nodrio-0.2.56-NoGoogle-macOS-arm64.zip` |
+| Windows (일반 Intel·AMD) | `nodrio-0.2.56-NoGoogle-Windows-x64.zip` |
+| Windows (ARM, Snapdragon 등) | `nodrio-0.2.56-NoGoogle-Windows-arm64.zip` |
 
 Intel Mac용은 없습니다.
 
@@ -37,7 +37,6 @@ Intel Mac용은 없습니다.
 ## 문제가 생기면
 
 설정 창 오른쪽 아래 **nodrio 정보 → 오류 진단 파일 저장**으로 파일을 만들어 보내 주세요. 어떤 동작을 하다 생겼는지도 함께 알려 주면 됩니다.
-
 ## 저작권
 
 Copyright © 2026 nodrio. All rights reserved.

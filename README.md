@@ -1,16 +1,16 @@
-# nodrio 0.2.60 테스트판 설치 안내
+# nodrio 0.2.61 테스트판 설치 안내
 
 정식 서명을 받기 전의 테스트판입니다. 그래서 설치할 때 운영체제가 한 번 막습니다. 아래 순서대로 풀면 됩니다. 자동 업데이트와 Google 로그인은 이 판에 없습니다.
 
 ## 받을 파일
 
-https://github.com/nodrio-com/nodrio-releases/releases/tag/v0.2.60 에서 받습니다.
+https://github.com/nodrio-com/nodrio-releases/releases/tag/v0.2.61 에서 받습니다.
 
 | 컴퓨터 | 파일 |
 | --- | --- |
-| Mac (M1 이후, Apple Silicon) | `nodrio-0.2.60-NoGoogle-macOS-arm64.zip` |
-| Windows (일반 Intel·AMD) | `nodrio-0.2.60-NoGoogle-Windows-x64.zip` |
-| Windows (ARM, Snapdragon 등) | `nodrio-0.2.60-NoGoogle-Windows-arm64.zip` |
+| Mac (M1 이후, Apple Silicon) | `nodrio-0.2.61-NoGoogle-macOS-arm64.zip` |
+| Windows (일반 Intel·AMD) | `nodrio-0.2.61-NoGoogle-Windows-x64.zip` |
+| Windows (ARM, Snapdragon 등) | `nodrio-0.2.61-NoGoogle-Windows-arm64.zip` |
 
 Intel Mac용은 없습니다.
 
@@ -23,9 +23,11 @@ Intel Mac용은 없습니다.
 
 ## Windows
 
-1. zip을 원하는 폴더에 **전부** 풉니다. 압축 파일 안에서 바로 실행하면 안 됩니다.
-2. `nodrio.exe`를 실행합니다.
-3. "Windows의 PC 보호" 창이 뜨면 **추가 정보 → 실행**을 누릅니다.
+1. `nodrio-0.2.61-NoGoogle-Windows-x64-Setup.exe`(ARM PC는 `Windows-arm64-Setup.exe`)를 실행합니다.
+2. "Windows의 PC 보호" 창이 뜨면 **추가 정보 → 실행**을 누릅니다.
+3. **설치**를 누르면 관리자 권한 없이 설치되고 바로 켜집니다. "파일 변환 도구도 함께 설치"를 체크해 두면 처음 켤 때 FFmpeg·LibreOffice 공식 배포본을 설치합니다(LibreOffice는 Windows 확인 창이 한 번 뜹니다). 나중에 파일 변환 창의 **설치하기**로도 설치할 수 있습니다.
+
+설치 없이 쓰려면 zip을 원하는 폴더에 **전부** 풀고 `nodrio.exe`를 실행합니다.
 
 ## 알아 둘 것
 

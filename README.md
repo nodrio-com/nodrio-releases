@@ -1,25 +1,24 @@
-# nodrio 0.2.65 테스트판 설치 안내
+# nodrio 테스트판 설치 안내
 
-정식 서명을 받기 전의 테스트판입니다. 그래서 설치할 때 운영체제가 한 번 막습니다. 아래 순서대로 풀면 됩니다. 자동 업데이트와 Google 로그인은 이 판에 없습니다.
+Mac은 [0.2.71](https://github.com/nodrio-com/nodrio-releases/releases/tag/v0.2.71), Windows는 [0.2.65](https://github.com/nodrio-com/nodrio-releases/releases/tag/v0.2.65)를 받으세요. 정식 서명 전이라 처음 열 때 운영체제가 실행을 차단할 수 있습니다. 자동 업데이트는 지원하지 않습니다.
 
 ## 받을 파일
 
-https://github.com/nodrio-com/nodrio-releases/releases/tag/v0.2.65 에서 받습니다.
-
-| 컴퓨터 | 파일 |
+| 컴퓨터 | 다운로드 |
 | --- | --- |
-| Mac (M1 이후, Apple Silicon) | `nodrio-0.2.65-NoGoogle-macOS-arm64.zip` |
-| Windows (일반 Intel·AMD) | `nodrio-0.2.65-NoGoogle-Windows-x64.zip` |
-| Windows (ARM, Snapdragon 등) | `nodrio-0.2.65-NoGoogle-Windows-arm64.zip` |
+| Mac (M1 이후, macOS 13 이상) | [ZIP](https://github.com/nodrio-com/nodrio-releases/releases/download/v0.2.71/nodrio-0.2.71-Test-macOS-arm64.zip) 또는 [PKG](https://github.com/nodrio-com/nodrio-releases/releases/download/v0.2.71/nodrio-0.2.71-Test-macOS-arm64.pkg) |
+| Windows (Intel·AMD) | [설치 파일](https://github.com/nodrio-com/nodrio-releases/releases/download/v0.2.65/nodrio-0.2.65-NoGoogle-Windows-x64-Setup.exe) |
+| Windows (ARM, Snapdragon 등) | [설치 파일](https://github.com/nodrio-com/nodrio-releases/releases/download/v0.2.65/nodrio-0.2.65-NoGoogle-Windows-arm64-Setup.exe) |
 
-Intel Mac용은 없습니다.
+각 버전의 SHA256SUMS.txt에서 파일의 체크섬을 확인할 수 있습니다. Intel Mac용은 없습니다.
 
 ## Mac
 
-1. zip을 풀고 `nodrio.app`을 응용 프로그램 폴더로 옮깁니다.
-2. 더블클릭하면 "확인할 수 없는 개발자" 경고가 뜹니다. **완료**를 누릅니다.
-3. **시스템 설정 → 개인정보 보호 및 보안**을 열고 아래쪽 "nodrio 차단됨" 옆의 **그래도 열기**를 누릅니다.
-4. 처음 실행하면 손쉬운 사용, 캘린더 등 권한을 묻습니다. 쓰려는 기능만 허용하면 됩니다.
+1. 실행 중인 nodrio를 종료합니다. ZIP을 풀고 `nodrio.app`을 응용 프로그램 폴더로 옮기거나 PKG를 실행합니다. 두 파일 중 하나만 사용하세요.
+2. macOS에서 실행을 차단하면 파일의 출처와 체크섬을 확인한 뒤 **시스템 설정 → 개인정보 보호 및 보안**에서 nodrio의 실행을 허용할 수 있습니다.
+3. 필요한 기능의 권한만 허용하세요. Google과 Apple 캘린더는 설정에서 연결합니다. 공개 공유 기능은 macOS 15 이상에서 지원합니다.
+
+Mac의 **nodrio 정보**에 ‘내부 검증용’으로 표시되는 0.2.71이 이번 공개 테스트판입니다. Windows 0.2.65는 Google 로그인을 지원하지 않습니다.
 
 ## Windows
 
@@ -38,7 +37,8 @@ Intel Mac용은 없습니다.
 
 ## 문제가 생기면
 
-설정 창 오른쪽 아래 **nodrio 정보 → 오류 진단 파일 저장**으로 파일을 만들어 보내 주세요. 어떤 동작을 하다 생겼는지도 함께 알려 주면 됩니다.
+운영체제와 nodrio 버전, 문제가 발생한 동작을 알려 주세요. Windows에서는 설정 창 오른쪽 아래 **nodrio 정보 → 오류 진단 파일 저장**으로 진단 파일을 만들 수 있습니다.
+
 ## 저작권
 
 Copyright © 2026 nodrio. All rights reserved.

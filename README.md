@@ -1,14 +1,14 @@
 # nodrio 테스트판 설치 안내
 
-Mac은 [0.2.71](https://github.com/nodrio-com/nodrio-releases/releases/tag/v0.2.71), Windows는 [0.2.72](https://github.com/nodrio-com/nodrio-releases/releases/tag/v0.2.72)를 받으세요. 정식 서명 전이라 처음 열 때 운영체제가 실행을 차단할 수 있습니다. 자동 업데이트는 지원하지 않습니다.
+Mac은 [0.2.71](https://github.com/nodrio-com/nodrio-releases/releases/tag/v0.2.71), Windows는 [0.2.73](https://github.com/nodrio-com/nodrio-releases/releases/tag/v0.2.73)를 받으세요. 정식 서명 전이라 처음 열 때 운영체제가 실행을 차단할 수 있습니다. 자동 업데이트는 지원하지 않습니다.
 
 ## 받을 파일
 
 | 컴퓨터 | 다운로드 |
 | --- | --- |
 | Mac (M1 이후, macOS 13 이상) | [ZIP](https://github.com/nodrio-com/nodrio-releases/releases/download/v0.2.71/nodrio-0.2.71-Test-macOS-arm64.zip) 또는 [PKG](https://github.com/nodrio-com/nodrio-releases/releases/download/v0.2.71/nodrio-0.2.71-Test-macOS-arm64.pkg) |
-| Windows (Intel·AMD) | [설치 파일](https://github.com/nodrio-com/nodrio-releases/releases/download/v0.2.72/nodrio-0.2.72-Test-Windows-x64-Setup.exe) |
-| Windows (ARM, Snapdragon 등) | [설치 파일](https://github.com/nodrio-com/nodrio-releases/releases/download/v0.2.72/nodrio-0.2.72-Test-Windows-arm64-Setup.exe) |
+| Windows (Intel·AMD) | [설치 파일](https://github.com/nodrio-com/nodrio-releases/releases/download/v0.2.73/nodrio-0.2.73-Test-Windows-x64-Setup.exe) |
+| Windows (ARM, Snapdragon 등) | [설치 파일](https://github.com/nodrio-com/nodrio-releases/releases/download/v0.2.73/nodrio-0.2.73-Test-Windows-arm64-Setup.exe) |
 
 각 버전의 SHA256SUMS.txt에서 파일의 체크섬을 확인할 수 있습니다. Intel Mac용은 없습니다.
 
@@ -22,7 +22,9 @@ Mac의 **nodrio 정보**에 ‘내부 검증용’으로 표시되는 0.2.71이 
 
 ## Windows
 
-1. `nodrio-0.2.72-Test-Windows-x64-Setup.exe`(ARM PC는 `Windows-arm64-Setup.exe`)를 실행합니다.
+0.2.73에서는 달력을 클릭해도 탐색기 등 다른 창 뒤에 머물도록 수정했습니다. 이전 버전을 쓰고 있다면 nodrio를 종료한 뒤 새 설치 파일을 실행하세요.
+
+1. `nodrio-0.2.73-Test-Windows-x64-Setup.exe`(ARM PC는 `Windows-arm64-Setup.exe`)를 실행합니다.
 2. "Windows의 PC 보호" 창이 뜨면 **추가 정보 → 실행**을 누릅니다.
 3. **설치**를 누르면 관리자 권한 없이 설치되고 바로 켜집니다. 파일 변환 도구(FFmpeg·LibreOffice 공식 배포본)가 없으면 설치 중 함께 내려받습니다. LibreOffice 설치에는 관리자 승인이 필요할 수 있습니다. 나중에 파일 변환 창의 **설치하기**로도 설치할 수 있습니다.
 
